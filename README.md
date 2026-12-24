@@ -5,6 +5,15 @@
 
 I'm a fourth-year engineering student in computer science, specialising in artificial intelligence, at [UMMTO](https://www.ummto.dz/). I build AI systems from the matrix multiply up, and the web and mobile apps that put them in people's hands.
 
+
+## GitHub stats
+
+<p align="center">
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=yacineboudjabout-ummto&show_icons=true&bg_color=0b1118&title_color=4cc9e0&text_color=eef3f9&border_color=2a3646&border_radius=10&icon_color=3ddc97&ring_color=b9a2ff" alt="Yacine's GitHub stats: stars, commits, pull requests and issues" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs?username=yacineboudjabout-ummto&layout=compact&langs_count=8&bg_color=0b1118&title_color=4cc9e0&text_color=eef3f9&border_color=2a3646&border_radius=10" alt="Most used languages" />
+<img src="https://streak-stats.demolab.com?user=yacineboudjabout-ummto&card_width=760&background=0b1118&border=2a3646&stroke=2a3646&ring=f5a83b&fire=f5a83b&currStreakLabel=f5a83b&currStreakNum=eef3f9&sideNums=eef3f9&sideLabels=eef3f9&dates=a9b6c6&border_radius=10" alt="Total contributions, current streak and longest streak" />
+</p>
+
 ## Selected work
 
 <table>
@@ -59,14 +68,6 @@ I'm a fourth-year engineering student in computer science, specialising in artif
 **Platform**
 
 ![Docker](https://img.shields.io/badge/Docker-1b2633?style=for-the-badge&logo=docker&logoColor=f5a83b) ![Linux](https://img.shields.io/badge/Linux-1b2633?style=for-the-badge&logo=linux&logoColor=f5a83b)
-
-## GitHub stats
-
-<p align="center">
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=yacineboudjabout-ummto&show_icons=true&bg_color=0b1118&title_color=4cc9e0&text_color=eef3f9&border_color=2a3646&border_radius=10&icon_color=3ddc97&ring_color=b9a2ff" alt="Yacine's GitHub stats: stars, commits, pull requests and issues" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs?username=yacineboudjabout-ummto&layout=compact&langs_count=8&bg_color=0b1118&title_color=4cc9e0&text_color=eef3f9&border_color=2a3646&border_radius=10" alt="Most used languages" />
-<img src="https://streak-stats.demolab.com?user=yacineboudjabout-ummto&card_width=760&background=0b1118&border=2a3646&stroke=2a3646&ring=f5a83b&fire=f5a83b&currStreakLabel=f5a83b&currStreakNum=eef3f9&sideNums=eef3f9&sideLabels=eef3f9&dates=a9b6c6&border_radius=10" alt="Total contributions, current streak and longest streak" />
-</p>
 
 ## Let's collaborate
 
